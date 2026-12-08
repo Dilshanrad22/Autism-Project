@@ -1,0 +1,124 @@
+[
+  {
+    "id": "morning",
+    "title": { "si": "උදෑසන වැඩ", "ta": "காலைப் பழக்கம்", "en": "Morning routine" },
+    "image": "/images/icons/sun.svg",
+    "sample": true,
+    "steps": [
+      {
+        "id": "wake",
+        "si": "අවදි වෙන්න",
+        "ta": "எழுந்திரு",
+        "en": "Wake up",
+        "image": "/images/icons/sun.svg"
+      },
+      {
+        "id": "teeth",
+        "si": "දත් මදින්න",
+        "ta": "பல் துலக்கு",
+        "en": "Brush teeth",
+        "image": "/images/icons/toothbrush.svg"
+      },
+      {
+        "id": "wash",
+        "si": "නාන්න",
+        "ta": "குளி",
+        "en": "Take a bath",
+        "image": "/images/icons/shower.svg"
+      },
+      {
+        "id": "dress",
+        "si": "ඇඳුම් අඳින්න",
+        "ta": "ஆடை அணி",
+        "en": "Get dressed",
+        "image": "/images/icons/shirt.svg"
+      },
+      {
+        "id": "eat",
+        "si": "උදේ කෑම කන්න",
+        "ta": "காலை உணவு சாப்பிடு",
+        "en": "Eat breakfast",
+        "image": "/images/icons/breakfast.svg"
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": { "si": "පාසලට යාම", "ta": "பள்ளிக்குச் செல்லுதல்", "en": "Going to school" },
+    "image": "/images/icons/school.svg",
+    "sample": true,
+    "steps": [
+      {
+        "id": "bag",
+        "si": "බෑගය ගන්න",
+        "ta": "பையை எடு",
+        "en": "Pack your bag",
+        "image": "/images/icons/backpack.svg"
+      },
+      {
+        "id": "shoes",
+        "si": "සපත්තු දාන්න",
+        "ta": "காலணி அணி",
+        "en": "Put on shoes",
+        "image": "/images/icons/shoe.svg"
+      },
+      {
+        "id": "bus",
+        "si": "බසයට නගින්න",
+        "ta": "பேருந்தில் ஏறு",
+        "en": "Get on the bus",
+        "image": "/images/icons/bus.svg"
+      },
+      {
+        "id": "arrive",
+        "si": "පාසලට එන්න",
+        "ta": "பள்ளியை அடை",
+        "en": "Arrive at school",
+        "image": "/images/icons/school.svg"
+      }
+    ]
+  },
+  {
+    "id": "bedtime",
+    "title": { "si": "නින්දට යාම", "ta": "உறங்கும் நேரப் பழக்கம்", "en": "Bedtime routine" },
+    "image": "/images/icons/moon.svg",
+    "sample": true,
+    "steps": [
+      {
+        "id": "dinner",
+        "si": "රෑ කෑම කන්න",
+        "ta": "இரவு உணவு சாப்பிடு",
+        "en": "Eat dinner",
+        "image": "/images/icons/dinner.svg"
+      },
+      {
+        "id": "teeth",
+        "si": "දත් මදින්න",
+        "ta": "பல் துலக்கு",
+        "en": "Brush teeth",
+        "image": "/images/icons/toothbrush.svg"
+      },
+      {
+        "id": "story",
+        "si": "කතාවක් කියවන්න",
+        "ta": "கதை படி",
+        "en": "Read a story",
+        "image": "/images/icons/book.svg"
+      },
+      {
+        "id": "bed",
+        "si": "ඇඳට යන්න",
+        "ta": "படுக்கைக்குச் செல்",
+        "en": "Go to bed",
+        "image": "/images/icons/bed.svg"
+      },
+      {
+        "id": "sleep",
+        "si": "නිදාගන්න",
+        "ta": "தூங்கு",
+        "en": "Sleep",
+        "image": "/images/icons/sleep.svg"
+      }
+    ]
+  }
+]

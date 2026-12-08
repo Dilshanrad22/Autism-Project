@@ -1,0 +1,26 @@
+{
+  "sample": true,
+  "quote": {
+    "si": "සෑම දරුවෙකුටම, ඕනෑම හැකියාවකින්, එකට අයිති වී ඉගෙන ගත හැකි විය යුතුය.",
+    "ta": "ஒவ்வொரு குழந்தையும், எந்தத் திறனுடனும், ஒன்றாக இணைந்து கற்று வெற்றிபெற வேண்டும்.",
+    "en": "Inclusivity means designing learning so that every child, with every ability, can belong, participate, and succeed together."
+  },
+  "paragraphs": [
+    {
+      "si": "මෙය ශ්‍රී ලංකාවේ ඕටිසම් තත්ත්වය ඇති ප්‍රාථමික වියේ දරුවන් සඳහා නොමිලේ ලබාදෙන ඉගෙනුම් අවකාශයකි. නිවසේදී හෝ පන්තියේදී භාවිත කළ හැකි සරල, දෘශ්‍ය ක්‍රියාකාරකම් මෙහි ඇත.",
+      "ta": "இது இலங்கையில் ஆட்டிசம் உள்ள ஆரம்பப் பள்ளி வயதுக் குழந்தைகளுக்கான இலவசக் கற்றல் தளம். வீட்டிலோ வகுப்பறையிலோ பயன்படுத்தக்கூடிய எளிய காட்சி செயற்பாடுகள் இங்கு உள்ளன.",
+      "en": "This online library is a free learning space designed especially for primary-age children on the autism spectrum in Sri Lanka. It helps children learn through simple, visual activities that can be used at home or in the classroom."
+    },
+    {
+      "si": "කළුබෝවිල ලියෝ සමාජය අන්තර්කරණ අධ්‍යාපනය සහ ප්‍රජා සේවය සඳහා වූ කැපවීමක් ලෙස මෙම ව්‍යාපෘතිය නිර්මාණය කර පවත්වාගෙන යයි.",
+      "ta": "உள்ளடங்கல் கல்வி மற்றும் சமூக சேவைக்கான அர்ப்பணிப்பாக, களுபோவில லியோ கழகம் இந்தத் திட்டத்தை உருவாக்கிப் பராமரிக்கிறது.",
+      "en": "This project is created and maintained by the Leo Club of Kalubowila as part of its commitment to inclusive education and community service."
+    },
+    {
+      "si": "ගුරුවරුන්, දෙමාපියන් සහ ස්වේච්ඡා සේවකයන්ට අදහස් බෙදාගැනීමට සහ නව සම්පත් යෝජනා කිරීමට අපි ආරාධනා කරමු.",
+      "ta": "ஆசிரியர்கள், பெற்றோர் மற்றும் தன்னார்வலர்கள் தங்கள் கருத்துகளைப் பகிரவும் புதிய வளங்களைப் பரிந்துரைக்கவும் அழைக்கிறோம்.",
+      "en": "Teachers, parents and volunteers are invited to share ideas and suggest new resources so this space can grow over time."
+    }
+  ],
+  "contact": { "email": "hello@example.org", "phone": "000 000 0000" }
+}

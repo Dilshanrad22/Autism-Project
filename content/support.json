@@ -1,0 +1,66 @@
+[
+  {
+    "id": "clinic",
+    "image": "/images/icons/hospital.svg",
+    "contact": "000 000 0000",
+    "sample": true,
+    "name": {
+      "si": "ළමා සායනය (නියැදි)",
+      "ta": "குழந்தைகள் மருத்துவ நிலையம் (மாதிரி)",
+      "en": "Child clinic (sample)"
+    },
+    "description": {
+      "si": "ළඟම රජයේ රෝහලෙන් විමසන්න.",
+      "ta": "அருகிலுள்ள அரசு மருத்துவமனையில் கேளுங்கள்.",
+      "en": "Ask at your nearest government hospital."
+    }
+  },
+  {
+    "id": "therapy",
+    "image": "/images/icons/talk.svg",
+    "contact": "000 000 0000",
+    "sample": true,
+    "name": {
+      "si": "කථන චිකිත්සාව (නියැදි)",
+      "ta": "பேச்சு சிகிச்சை (மாதிரி)",
+      "en": "Speech therapy (sample)"
+    },
+    "description": {
+      "si": "කථන හා සන්නිවේදන සහාය.",
+      "ta": "பேச்சு மற்றும் தொடர்பாடல் உதவி.",
+      "en": "Help with speech and communication."
+    }
+  },
+  {
+    "id": "school",
+    "image": "/images/icons/school.svg",
+    "contact": "000 000 0000",
+    "sample": true,
+    "name": {
+      "si": "විශේෂ අධ්‍යාපන ඒකකය (නියැදි)",
+      "ta": "விசேட கல்விப் பிரிவு (மாதிரி)",
+      "en": "Special education unit (sample)"
+    },
+    "description": {
+      "si": "කලාප අධ්‍යාපන කාර්යාලයෙන් විමසන්න.",
+      "ta": "வலயக் கல்வி அலுவலகத்தில் கேளுங்கள்.",
+      "en": "Ask your zonal education office."
+    }
+  },
+  {
+    "id": "group",
+    "image": "/images/icons/people.svg",
+    "contact": "000 000 0000",
+    "sample": true,
+    "name": {
+      "si": "දෙමාපිය සහාය කණ්ඩායම (නියැදි)",
+      "ta": "பெற்றோர் ஆதரவுக் குழு (மாதிரி)",
+      "en": "Parent support group (sample)"
+    },
+    "description": {
+      "si": "අනෙක් පවුල් සමඟ අත්දැකීම් බෙදාගන්න.",
+      "ta": "மற்ற குடும்பங்களுடன் அனுபவங்களைப் பகிருங்கள்.",
+      "en": "Share experiences with other families."
+    }
+  }
+]

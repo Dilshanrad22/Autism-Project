@@ -1,0 +1,90 @@
+[
+  {
+    "id": "short",
+    "image": "/images/icons/clock.svg",
+    "sample": true,
+    "title": { "si": "කෙටි කාලයක්", "ta": "குறுகிய நேரம்", "en": "Keep it short" },
+    "body": {
+      "si": "විනාඩි 5-10ක් ප්‍රමාණවත්.",
+      "ta": "5-10 நிமிடங்கள் போதும்.",
+      "en": "Five to ten minutes is enough."
+    }
+  },
+  {
+    "id": "pictures",
+    "image": "/images/icons/picture.svg",
+    "sample": true,
+    "title": { "si": "පින්තූර භාවිත කරන්න", "ta": "படங்களைப் பயன்படுத்துங்கள்", "en": "Use pictures" },
+    "body": {
+      "si": "වචන සමඟ පින්තූරයක් පෙන්වන්න.",
+      "ta": "சொல்லுடன் ஒரு படத்தைக் காட்டுங்கள்.",
+      "en": "Show a picture along with your words."
+    }
+  },
+  {
+    "id": "routine",
+    "image": "/images/icons/calendar.svg",
+    "sample": true,
+    "title": { "si": "එකම පිළිවෙළ", "ta": "ஒரே ஒழுங்கு", "en": "Keep a routine" },
+    "body": {
+      "si": "හැකි නම් සෑම දිනම එකම වේලාවක කරන්න.",
+      "ta": "முடிந்தால் தினமும் ஒரே நேரத்தில் செய்யுங்கள்.",
+      "en": "Try the same time each day."
+    }
+  },
+  {
+    "id": "praise",
+    "image": "/images/icons/clap.svg",
+    "sample": true,
+    "title": { "si": "උත්සාහය අගය කරන්න", "ta": "முயற்சியைப் பாராட்டுங்கள்", "en": "Praise the effort" },
+    "body": {
+      "si": "කුඩා උත්සාහයකටත් සතුට පෙන්වන්න.",
+      "ta": "சிறிய முயற்சியையும் மகிழ்ந்து பாராட்டுங்கள்.",
+      "en": "Celebrate every small try."
+    }
+  },
+  {
+    "id": "quiet",
+    "image": "/images/icons/quiet.svg",
+    "sample": true,
+    "title": { "si": "නිස්කලංක තැනක්", "ta": "அமைதியான இடம்", "en": "Find a quiet place" },
+    "body": {
+      "si": "ශබ්දය සහ බාධා අඩු කරන්න.",
+      "ta": "சத்தத்தையும் கவனச்சிதறலையும் குறையுங்கள்.",
+      "en": "Reduce noise and distractions."
+    }
+  },
+  {
+    "id": "choice",
+    "image": "/images/icons/choice.svg",
+    "sample": true,
+    "title": { "si": "තේරීමක් දෙන්න", "ta": "தேர்வு கொடுங்கள்", "en": "Offer a choice" },
+    "body": {
+      "si": "විකල්ප දෙකකින් එකක් තෝරන්න ඉඩ දෙන්න.",
+      "ta": "இரண்டில் ஒன்றைத் தேர்ந்தெடுக்க விடுங்கள்.",
+      "en": "Let your child pick between two things."
+    }
+  },
+  {
+    "id": "break",
+    "image": "/images/icons/break.svg",
+    "sample": true,
+    "title": { "si": "විවේකයක් ගන්න", "ta": "இடைவேளை எடுங்கள்", "en": "Allow breaks" },
+    "body": {
+      "si": "දරුවා වෙහෙසට පත් නම් නවතින්න.",
+      "ta": "குழந்தை சோர்ந்தால் நிறுத்துங்கள்.",
+      "en": "Stop if your child is tired or upset."
+    }
+  },
+  {
+    "id": "simple",
+    "image": "/images/icons/talk.svg",
+    "sample": true,
+    "title": { "si": "සරලව කතා කරන්න", "ta": "எளிமையாகப் பேசுங்கள்", "en": "Speak simply" },
+    "body": {
+      "si": "කෙටි වාක්‍ය කියා පිළිතුරට කාලය දෙන්න.",
+      "ta": "சிறு வாக்கியங்களில் பேசி, பதிலளிக்க நேரம் கொடுங்கள்.",
+      "en": "Use short sentences and wait for a reply."
+    }
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "site": {
+    "name": "We All Belong Together",
+    "tagline": "Virtual Library",
+    "club": "Leo Club of Kalubowila",
+    "description": "A free, calm learning site for children with autism and their parents in Sri Lanka."
+  },
+  "nav": {
+    "label": "Main menu",
+    "home": "Home",
+    "numbers": "Numbers",
+    "routines": "Routines",
+    "parents": "Parents",
+    "about": "About",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "calm": { "label": "Calm mode", "on": "On", "off": "Off" },
+  "home": {
+    "welcome": "Hello! I am Ali. Let's learn together.",
+    "how": "How to use this site",
+    "step1": "Pick a picture",
+    "step2": "Tap and learn",
+    "step3": "Take your time",
+    "soon": "Coming soon",
+    "words": "Language",
+    "games": "Games",
+    "feelings": "Feelings"
+  },
+  "numbers": {
+    "intro": "Tap each picture to count it.",
+    "cards": "Number cards",
+    "play": "Counting game",
+    "next": "Next",
+    "again": "Count again",
+    "done": "Well done! You counted them all."
+  },
+  "routines": {
+    "intro": "Pick a routine.",
+    "done": "Done",
+    "progress": "Progress",
+    "reset": "Start again",
+    "print": "Print",
+    "back": "All routines",
+    "complete": "Lovely! All steps are done."
+  },
+  "parents": {
+    "tips": "Tips for parents",
+    "use": "How to use this site with your child",
+    "use1": "Sit beside your child and explore together.",
+    "use2": "Choose one activity at a time.",
+    "use3": "Turn on Calm mode if movement is too much.",
+    "use4": "Stop while it is still fun.",
+    "support": "Support in Sri Lanka",
+    "sample": "Sample entries. Real contacts will be added soon."
+  },
+  "about": {
+    "project": "About the project",
+    "involved": "Get involved",
+    "contact": "Contact us",
+    "email": "Email",
+    "phone": "Phone"
+  },
+  "footer": { "credit": "Pictures: Fluent Emoji by Microsoft (MIT licence)" },
+  "notFound": { "title": "Let's go back home" }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "one",
+    "value": 1,
+    "si": "එක",
+    "ta": "ஒன்று",
+    "en": "One",
+    "object": { "si": "අලියා", "ta": "யானை", "en": "Elephant" },
+    "image": "/images/icons/elephant.svg",
+    "sample": true
+  },
+  {
+    "id": "two",
+    "value": 2,
+    "si": "දෙක",
+    "ta": "இரண்டு",
+    "en": "Two",
+    "object": { "si": "අඹ", "ta": "மாம்பழம்", "en": "Mango" },
+    "image": "/images/icons/mango.svg",
+    "sample": true
+  },
+  {
+    "id": "three",
+    "value": 3,
+    "si": "තුන",
+    "ta": "மூன்று",
+    "en": "Three",
+    "object": { "si": "තරු", "ta": "நட்சத்திரம்", "en": "Star" },
+    "image": "/images/icons/star.svg",
+    "sample": true
+  },
+  {
+    "id": "four",
+    "value": 4,
+    "si": "හතර",
+    "ta": "நான்கு",
+    "en": "Four",
+    "object": { "si": "මාළු", "ta": "மீன்", "en": "Fish" },
+    "image": "/images/icons/fish.svg",
+    "sample": true
+  },
+  {
+    "id": "five",
+    "value": 5,
+    "si": "පහ",
+    "ta": "ஐந்து",
+    "en": "Five",
+    "object": { "si": "බැලූන්", "ta": "பலூன்", "en": "Balloon" },
+    "image": "/images/icons/balloon.svg",
+    "sample": true
+  },
+  {
+    "id": "six",
+    "value": 6,
+    "si": "හය",
+    "ta": "ஆறு",
+    "en": "Six",
+    "object": { "si": "මල්", "ta": "பூ", "en": "Flower" },
+    "image": "/images/icons/flower.svg",
+    "sample": true
+  },
+  {
+    "id": "seven",
+    "value": 7,
+    "si": "හත",
+    "ta": "ஏழு",
+    "en": "Seven",
+    "object": { "si": "සමනලයින්", "ta": "வண்ணத்துப்பூச்சி", "en": "Butterfly" },
+    "image": "/images/icons/butterfly.svg",
+    "sample": true
+  },
+  {
+    "id": "eight",
+    "value": 8,
+    "si": "අට",
+    "ta": "எட்டு",
+    "en": "Eight",
+    "object": { "si": "පොල්", "ta": "தேங்காய்", "en": "Coconut" },
+    "image": "/images/icons/coconut.svg",
+    "sample": true
+  },
+  {
+    "id": "nine",
+    "value": 9,
+    "si": "නවය",
+    "ta": "ஒன்பது",
+    "en": "Nine",
+    "object": { "si": "කුරුල්ලන්", "ta": "பறவை", "en": "Bird" },
+    "image": "/images/icons/bird.svg",
+    "sample": true
+  },
+  {
+    "id": "ten",
+    "value": 10,
+    "si": "දහය",
+    "ta": "பத்து",
+    "en": "Ten",
+    "object": { "si": "ඇපල්", "ta": "ஆப்பிள்", "en": "Apple" },
+    "image": "/images/icons/apple.svg",
+    "sample": true
+  }
+]
